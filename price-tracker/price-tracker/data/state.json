@@ -50,7 +50,7 @@
  },
  "health": {
   "Costco": {
-   "fails": 3,
+   "fails": 4,
    "warned": false
   },
   "JB Hi-Fi": {
