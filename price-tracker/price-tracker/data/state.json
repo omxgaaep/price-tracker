@@ -50,8 +50,8 @@
  },
  "health": {
   "Costco": {
-   "fails": 6,
-   "warned": true
+   "fails": 0,
+   "warned": false
   },
   "JB Hi-Fi": {
    "fails": 0,
@@ -67,7 +67,7 @@
   }
  },
  "initialised": true,
- "last_summary": "2026-11-29",
+ "last_summary": "2026-11-30",
  "lows": {
   "MacBook Air 13\" M5 16GB/512GB": {
    "date": "23 Nov",
