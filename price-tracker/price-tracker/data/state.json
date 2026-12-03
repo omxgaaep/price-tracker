@@ -23,9 +23,9 @@
  },
  "current": {
   "MacBook Air 13\" M5 16GB/512GB": {
-   "price": 1797.0,
-   "retailer": "JB Hi-Fi",
-   "url": "https://www.jbhifi.com.au/products/apple-macbook-air-13-inch-with-m5-chip-512gb-16gb-midnight"
+   "price": 1799.99,
+   "retailer": "Costco",
+   "url": "https://www.costco.com.au/Computers/Laptops/Apple-MacBooks/Apple-13-Inch-MacBook-Air-M5-Chip-With-10-Core-CPU-And-8-Core-GPU-16GB-512GB-SSD/p/261323"
   },
   "MacBook Air 15\" M5 16GB/512GB": {
    "price": 2199.0,
@@ -67,7 +67,7 @@
   }
  },
  "initialised": true,
- "last_summary": "2026-12-02",
+ "last_summary": "2026-12-03",
  "lows": {
   "MacBook Air 13\" M5 16GB/512GB": {
    "date": "23 Nov",
@@ -101,7 +101,7 @@
   }
  },
  "summary_prices": {
-  "MacBook Air 13\" M5 16GB/512GB": 1797.0,
+  "MacBook Air 13\" M5 16GB/512GB": 1799.99,
   "MacBook Air 15\" M5 16GB/512GB": 2199.0,
   "iPhone 16 128GB": 1347.0,
   "iPhone 17 256GB": 1497.0,
