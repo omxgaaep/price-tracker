@@ -4,7 +4,7 @@
 
 # Which product families count. Anything else (iPhone Air, iPhone 15,
 # iPads, accessories...) is ignored.
-IPHONE_MODELS = ["16", "17", "17e"]
+IPHONE_MODELS = []                      # no iPhones
 MACBOOK_LINES = ["Air"]                 # MacBook Air only (13" and 15")
 MACBOOK_CHIPS = ["M5"]                  # latest chip only; add "M6" etc. when it comes out
 
@@ -15,15 +15,12 @@ MACBOOK_CHIPS = ["M5"]                  # latest chip only; add "M6" etc. when i
 LOWEST_SPEC_ONLY = True
 
 # Searches typed into each store's search box
-SEARCHES = ["iphone 16", "iphone 17", "iphone 17e", "macbook air"]
+SEARCHES = ["macbook air"]
 
 # Stores. "search" uses a real (headless) browser to read the store's
 # search results page; {q} is replaced with each search above.
 # "shopify_collection" reads JB Hi-Fi's product feed directly (fast + reliable).
 RETAILERS = [
-    {"name": "JB Hi-Fi", "type": "shopify_collection",
-     "url": "https://www.jbhifi.com.au/collections/mobile-phones/products.json",
-     "base": "https://www.jbhifi.com.au/products/"},
     {"name": "JB Hi-Fi", "type": "search",
      "url": "https://www.jbhifi.com.au/search?query={q}", "only": ["macbook air"]},
     {"name": "The Good Guys", "type": "search",
