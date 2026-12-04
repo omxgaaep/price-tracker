@@ -67,7 +67,7 @@
   }
  },
  "initialised": true,
- "last_summary": "2026-12-03",
+ "last_summary": "2026-12-04",
  "lows": {
   "MacBook Air 13\" M5 16GB/512GB": {
    "date": "23 Nov",
@@ -105,6 +105,6 @@
   "MacBook Air 15\" M5 16GB/512GB": 2199.0,
   "iPhone 16 128GB": 1347.0,
   "iPhone 17 256GB": 1497.0,
-  "iPhone 17e 256GB": 999.0
+  "iPhone 17e 256GB": 1099.99
  }
 }
