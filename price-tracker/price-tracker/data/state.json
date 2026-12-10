@@ -40,7 +40,7 @@
   }
  },
  "initialised": true,
- "last_summary": "2026-12-09",
+ "last_summary": "2026-12-10",
  "lows": {
   "MacBook Air 13\" M5 16GB/512GB": {
    "date": "23 Nov",
@@ -56,7 +56,7 @@
   }
  },
  "summary_prices": {
-  "MacBook Air 13\" M5 16GB/512GB": 1799.99,
-  "MacBook Air 15\" M5 16GB/512GB": 2199.0
+  "MacBook Air 13\" M5 16GB/512GB": 1999.99,
+  "MacBook Air 15\" M5 16GB/512GB": 2499.0
  }
 }
