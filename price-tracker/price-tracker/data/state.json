@@ -17,8 +17,8 @@
   },
   "MacBook Air 15\" M5 16GB/512GB": {
    "price": 2499.0,
-   "retailer": "JB Hi-Fi",
-   "url": "https://www.jbhifi.com.au/products/apple-macbook-air-15-inch-with-m5-chip-512gb-16gb-midnight"
+   "retailer": "The Good Guys",
+   "url": "https://www.thegoodguys.com.au/apple-macbook-air-15-inches-m5-chip-10-core-cpu-10-core-gpu-16gb-512gb-midnight-mdvh4xa"
   }
  },
  "health": {
@@ -27,7 +27,7 @@
    "warned": false
   },
   "JB Hi-Fi": {
-   "fails": 0,
+   "fails": 1,
    "warned": false
   },
   "Officeworks": {
